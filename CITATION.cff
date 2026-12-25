@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite it as below."
+title: "Do attention gates help a 3D U-Net on BraTS 2021? A three-seed ablation"
+authors:
+  - family-names: "[Yigithan]"
+    given-names: "[Hasan Eymen]"
+license: MIT
+repository-code: "https://github.com/[user]/brats-attention-ablation"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+
